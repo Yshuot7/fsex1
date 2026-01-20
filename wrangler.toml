@@ -1,0 +1,11 @@
+name = "state-management-app"
+compatibility_date = "2023-12-01"
+
+[build]
+command = "npm run build"
+publish = "build"
+
+[[redirects]]
+from = "/*"
+to = "/index.html"
+status = 200
